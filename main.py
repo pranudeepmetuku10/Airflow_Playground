@@ -14,7 +14,9 @@ from airflow.decorators import dag, task
 def starter_dag():
     @task
     def extract():
-        # replace with real extraction logic
+        # replace with real extraction logic 
+
+        extracts = f"Extracted data at {datetime.now()}"
         return {"value": 42}
 
     @task
